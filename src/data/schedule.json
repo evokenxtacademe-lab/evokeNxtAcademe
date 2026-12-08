@@ -1,0 +1,33 @@
+{
+  "eyebrow": "What a week looks like",
+  "title": "Study that fits around college or a job.",
+  "lead": "A sample week for one paper. Final batch timings are confirmed when you enrol.",
+  "week": [
+    { "day": "Mon", "title": "Live class", "detail": "7:00 to 8:30 PM IST", "type": "live" },
+    { "day": "Tue", "title": "Notes + practice", "detail": "Questions on the app", "type": "self" },
+    { "day": "Wed", "title": "Live class", "detail": "7:00 to 8:30 PM IST", "type": "live" },
+    { "day": "Thu", "title": "Doubt session", "detail": "Ask your teacher", "type": "self" },
+    { "day": "Fri", "title": "Live class", "detail": "7:00 to 8:30 PM IST", "type": "live" },
+    { "day": "Sat", "title": "Mock test", "detail": "Real exam format", "type": "test" },
+    {
+      "day": "Sun",
+      "title": "Revise recordings",
+      "detail": "Watch what you missed",
+      "type": "self"
+    }
+  ],
+  "demoSlots": {
+    "note": "Times come from our India schedule and are converted for your country. Daylight saving changes can shift them by an hour; we confirm on WhatsApp.",
+    "regions": [
+      { "name": "India", "offsetMinutes": 0, "tz": "IST" },
+      { "name": "UAE", "offsetMinutes": -90, "tz": "GST" },
+      { "name": "Saudi / Qatar", "offsetMinutes": -150, "tz": "AST" },
+      { "name": "UK", "offsetMinutes": -330, "tz": "GMT" },
+      { "name": "USA (East)", "offsetMinutes": -630, "tz": "EST" },
+      { "name": "USA (West)", "offsetMinutes": -810, "tz": "PST" }
+    ],
+    "weekdayIst": ["11:00", "17:00", "19:00", "20:30"],
+    "weekendIst": ["10:00", "11:30", "16:00", "19:00"],
+    "daysAhead": 7
+  }
+}

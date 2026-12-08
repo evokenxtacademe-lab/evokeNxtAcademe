@@ -1,0 +1,50 @@
+{
+  "eyebrow": "ACCA coaching · Hindi & Urdu",
+  "headline": {
+    "before": "Become a global accountant. ",
+    "highlight": "Learn ACCA",
+    "after": " in the language you think in."
+  },
+  "subtext": "Live classes with ACCA and CA qualified teachers, recordings you can replay, and mock exams that feel like the real paper. Study from your phone anywhere, or sit in a classroom centre.",
+  "modesLabel": "Ways to learn",
+  "modes": [
+    "Online: India and worldwide",
+    "Classroom: Mira Road, Gujarat",
+    "Opening: Colaba and more"
+  ],
+  "ctas": [
+    { "label": "Book a free demo class", "to": "/#book", "variant": "primary" },
+    { "label": "Where can I learn?", "to": "/#where", "variant": "ghost" }
+  ],
+  "photosLabel": "Real photos from our classes",
+  "photos": ["hero1", "hero2", "hero3"],
+  "stats": [
+    { "value": 500, "suffix": "+", "label": "students enrolled" },
+    { "value": 13, "suffix": "", "label": "ACCA papers covered" },
+    { "value": 10, "suffix": "+", "label": "expert faculty" }
+  ],
+  "phone": {
+    "live": "LIVE NOW",
+    "studied": "412 min studied",
+    "lecture": "Financial Reporting (FR)",
+    "lectureSub": "Lecture 12 · Accruals and payables",
+    "ledger": [
+      { "label": "Dr  Inventory", "value": "1,20,000", "type": "dr" },
+      { "label": "Cr  Trade payables", "value": "1,20,000", "type": "cr" },
+      { "label": "Balance", "value": "0", "type": "tot" }
+    ],
+    "chat": [
+      { "from": "Student", "text": "Sir, why is this a current liability?", "side": "s" },
+      {
+        "from": "Teacher",
+        "text": "Because it is due within 12 months. Look at the due date.",
+        "side": "t"
+      }
+    ],
+    "tabs": ["Classes", "Recordings", "Mock tests", "Doubts"],
+    "floats": [
+      { "icon": "✓", "text": "Recorded for replay" },
+      { "icon": "?", "text": "Doubts answered fast" }
+    ]
+  }
+}

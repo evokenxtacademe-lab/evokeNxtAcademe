@@ -1,0 +1,12 @@
+{
+  "trustRow": [
+    "Real classroom photos",
+    "Live class recordings",
+    "Faculty profiles",
+    "Student results, shared honestly",
+    "Visit before you join"
+  ],
+  "title": "What our students say",
+  "items": [],
+  "_comment": "Add real testimonials only, e.g. { \"name\": \"Ayesha K.\", \"role\": \"Cleared FR, Mumbai\", \"quote\": \"...\" }. The section stays hidden while items is empty."
+}

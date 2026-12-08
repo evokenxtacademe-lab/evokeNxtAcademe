@@ -1,0 +1,65 @@
+{
+  "eyebrow": "Free demo class",
+  "title": "Book your slot in under a minute.",
+  "lead": "Choose your country and we show times in your own clock. Your details go to our team on WhatsApp, and we confirm the slot there.",
+  "regionsLabel": "Students join from",
+  "regions": ["India", "UAE · Dubai", "USA", "UK", "Saudi Arabia", "Qatar", "Canada", "and more"],
+  "labels": {
+    "region": "1. Where are you joining from?",
+    "day": "2. Pick a day",
+    "time": "3. Pick a time (your local time)",
+    "name": "4. Your name",
+    "phone": "Phone or WhatsApp number",
+    "level": "I am a",
+    "mode": "How do you want to learn?"
+  },
+  "placeholders": { "name": "Full name", "phone": "10-digit mobile number" },
+  "levels": [
+    "Student after 12th",
+    "Graduate",
+    "Working professional",
+    "CA / CMA student",
+    "Parent booking for my child"
+  ],
+  "modes": [
+    "Online (live and recorded)",
+    "Classroom (Mira Road or Gujarat)",
+    "Notify me: new centre opening",
+    "Not sure, advise me"
+  ],
+  "errors": {
+    "nameRequired": "Please add your name.",
+    "nameShort": "Your name needs at least 2 letters.",
+    "phoneRequired": "Please add your mobile number.",
+    "phoneInvalid": "Enter a valid 10-digit Indian mobile number (starts with 6, 7, 8 or 9).",
+    "level": "Please choose who you are.",
+    "mode": "Please choose how you want to learn."
+  },
+  "summaryThatIs": "That is",
+  "prevDay": "prev day",
+  "nextDay": "next day",
+  "submit": "Book my free demo",
+  "submitting": "Saving…",
+  "whatsapp": "Send my slot on WhatsApp",
+  "privacy": "We save your request on this device only. Nothing is sent until you tap WhatsApp.",
+  "success": {
+    "eyebrow": "Request saved",
+    "title": "Thank you, {name}. Your demo request is saved.",
+    "text": "Here is a summary. Send it to us on WhatsApp and we confirm your slot there.",
+    "fields": {
+      "name": "Name",
+      "phone": "Phone",
+      "level": "I am a",
+      "mode": "Learning mode",
+      "country": "Country",
+      "slot": "Preferred slot"
+    },
+    "again": "Book another slot",
+    "whatsapp": "Confirm on WhatsApp"
+  },
+  "whatsappMessage": "Hi EvokeNxt Academe, I want to book a free ACCA demo class.\nName: {name}\nPhone: {phone}\nI am a: {level}\nLearning mode: {mode}\nCountry: {country}\nPreferred slot: {slot}",
+  "page": {
+    "title": "Book a free demo class",
+    "description": "Book a free ACCA demo class in Hindi and Urdu. Choose your country, day and time; we confirm on WhatsApp."
+  }
+}

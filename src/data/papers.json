@@ -1,0 +1,261 @@
+{
+  "eyebrow": "ACCA papers",
+  "title": "Every paper, level by level.",
+  "lead": "Tap a level to see its papers.",
+  "note": "Choose any 2 of the 4 option papers at Professional level. Fees depend on the papers and batch you pick; we share them on the demo call.",
+  "feesCta": "Ask for fees on WhatsApp",
+  "levels": [
+    {
+      "id": "knowledge",
+      "n": "1",
+      "name": "Knowledge",
+      "summary": "3 papers · starting point",
+      "intro": "The foundation of ACCA. You learn how businesses work and the basics of financial and management accounting."
+    },
+    {
+      "id": "skills",
+      "n": "2",
+      "name": "Skills",
+      "summary": "6 papers · build real skills",
+      "intro": "Apply what you know to law, tax, audit, reporting, performance and financial management."
+    },
+    {
+      "id": "professional",
+      "n": "3",
+      "name": "Professional",
+      "summary": "2 core + 2 option papers",
+      "intro": "Think and act like a finance leader. Two essential papers plus any two of four options."
+    }
+  ],
+  "papers": [
+    {
+      "code": "BT",
+      "level": "knowledge",
+      "name": "Business and Technology",
+      "description": "How organisations are structured, governed and managed, and how technology, people and the wider business environment shape the way they work.",
+      "topics": [
+        "Business organisation and governance",
+        "The role of accounting and finance",
+        "Leading and managing people",
+        "Personal effectiveness and communication",
+        "Professional ethics"
+      ],
+      "format": "On-demand computer-based exam"
+    },
+    {
+      "code": "MA",
+      "level": "knowledge",
+      "name": "Management Accounting",
+      "description": "Using cost and management accounting information to plan, control and make decisions inside a business.",
+      "topics": [
+        "Costing methods",
+        "Budgeting and forecasting",
+        "Standard costing and variances",
+        "Performance measurement",
+        "Data analysis for decisions"
+      ],
+      "format": "On-demand computer-based exam"
+    },
+    {
+      "code": "FA",
+      "level": "knowledge",
+      "name": "Financial Accounting",
+      "description": "The principles of double entry, recording transactions and preparing basic financial statements for single companies and simple groups.",
+      "topics": [
+        "Double entry bookkeeping",
+        "Trial balance and adjustments",
+        "Preparing financial statements",
+        "Basic consolidations",
+        "Interpreting financial statements"
+      ],
+      "format": "On-demand computer-based exam"
+    },
+    {
+      "code": "LW",
+      "level": "skills",
+      "name": "Corporate and Business Law",
+      "description": "The legal framework businesses operate in: contracts, employment, company formation, governance and insolvency. Available in global and country variants.",
+      "topics": [
+        "Legal systems and contract law",
+        "Employment law",
+        "Company formation and capital",
+        "Directors and corporate governance",
+        "Insolvency and fraudulent behaviour"
+      ],
+      "format": "On-demand computer-based exam"
+    },
+    {
+      "code": "PM",
+      "level": "skills",
+      "name": "Performance Management",
+      "description": "Applying management accounting techniques to plan, control and assess the performance of a business.",
+      "topics": [
+        "Specialist cost and management accounting",
+        "Decision-making techniques",
+        "Budgeting and control",
+        "Performance measurement and control"
+      ],
+      "format": "Session computer-based exam"
+    },
+    {
+      "code": "TX",
+      "level": "skills",
+      "name": "Taxation",
+      "description": "How tax works for individuals and companies, including income tax, corporation tax, capital gains and indirect taxes. Country variants are available.",
+      "topics": [
+        "Income tax and employment income",
+        "Corporation tax",
+        "Chargeable gains",
+        "Indirect taxes",
+        "Tax administration and compliance"
+      ],
+      "format": "Session computer-based exam"
+    },
+    {
+      "code": "FR",
+      "level": "skills",
+      "name": "Financial Reporting",
+      "description": "Preparing and interpreting financial statements for single companies and groups under International Financial Reporting Standards (IFRS).",
+      "topics": [
+        "Conceptual framework",
+        "Accounting standards (IFRS)",
+        "Group financial statements",
+        "Analysing and interpreting accounts",
+        "Preparing financial statements"
+      ],
+      "format": "Session computer-based exam"
+    },
+    {
+      "code": "AA",
+      "level": "skills",
+      "name": "Audit and Assurance",
+      "description": "The audit process from planning to reporting, including risk, internal control, evidence and professional ethics.",
+      "topics": [
+        "Audit framework and regulation",
+        "Planning and risk assessment",
+        "Internal control",
+        "Audit evidence",
+        "Review and reporting"
+      ],
+      "format": "Session computer-based exam"
+    },
+    {
+      "code": "FM",
+      "level": "skills",
+      "name": "Financial Management",
+      "description": "The skills a finance manager needs to make investment, financing and dividend decisions and manage working capital and risk.",
+      "topics": [
+        "Working capital management",
+        "Investment appraisal",
+        "Business finance and cost of capital",
+        "Business valuations",
+        "Risk management"
+      ],
+      "format": "Session computer-based exam"
+    },
+    {
+      "code": "SBL",
+      "level": "professional",
+      "name": "Strategic Business Leader",
+      "description": "A case-study exam that brings together leadership, governance, strategy, risk, technology and finance as a senior professional would face them.",
+      "topics": [
+        "Leadership and governance",
+        "Strategy and risk",
+        "Technology and data analytics",
+        "Organisational control and audit",
+        "Finance in planning and decision making"
+      ],
+      "format": "Essential · case-study exam",
+      "kind": "essential"
+    },
+    {
+      "code": "SBR",
+      "level": "professional",
+      "name": "Strategic Business Reporting",
+      "description": "Applying and evaluating complex reporting standards, group accounts and the ethical side of corporate reporting.",
+      "topics": [
+        "Reporting framework and ethics",
+        "Complex financial reporting",
+        "Group accounting",
+        "Interpreting reports for stakeholders",
+        "Current issues in reporting"
+      ],
+      "format": "Essential paper",
+      "kind": "essential"
+    },
+    {
+      "code": "AFM",
+      "level": "professional",
+      "name": "Advanced Financial Management",
+      "description": "Senior-level financial strategy: investment and financing decisions, mergers and acquisitions, restructuring and treasury risk.",
+      "topics": [
+        "Role of the senior financial adviser",
+        "Advanced investment appraisal",
+        "Acquisitions and mergers",
+        "Corporate reconstruction",
+        "Treasury and risk management"
+      ],
+      "format": "Option paper",
+      "kind": "option"
+    },
+    {
+      "code": "APM",
+      "level": "professional",
+      "name": "Advanced Performance Management",
+      "description": "Using strategic planning and performance management systems to evaluate and improve organisational performance.",
+      "topics": [
+        "Strategic planning and control",
+        "Performance management systems",
+        "Strategic performance measurement",
+        "Performance evaluation and corporate failure"
+      ],
+      "format": "Option paper",
+      "kind": "option"
+    },
+    {
+      "code": "ATX",
+      "level": "professional",
+      "name": "Advanced Taxation",
+      "description": "Advising individuals and businesses on complex tax matters and tax planning. Country variants are available.",
+      "topics": [
+        "Advanced personal taxation",
+        "Advanced corporate taxation",
+        "Tax planning",
+        "Ethics in tax advice"
+      ],
+      "format": "Option paper",
+      "kind": "option"
+    },
+    {
+      "code": "AAA",
+      "level": "professional",
+      "name": "Advanced Audit and Assurance",
+      "description": "Planning and managing complex audit and assurance engagements, with a focus on professional judgement and current issues.",
+      "topics": [
+        "Regulation and professional ethics",
+        "Quality management",
+        "Planning complex audits",
+        "Other assignments",
+        "Reporting"
+      ],
+      "format": "Option paper",
+      "kind": "option"
+    }
+  ],
+  "page": {
+    "title": "All ACCA papers",
+    "description": "Every ACCA paper taught in Hindi and Urdu: Knowledge (BT, MA, FA), Skills (LW, PM, TX, FR, AA, FM) and Professional (SBL, SBR, AFM, APM, ATX, AAA).",
+    "filterLabel": "Filter by level",
+    "allLabel": "All levels",
+    "viewPaper": "View paper",
+    "detailTopics": "What you will learn",
+    "detailFormat": "Exam type",
+    "detailLevel": "Level",
+    "detailHow": "How we teach it",
+    "detailHowText": "Live classes in Hindi and Urdu, recordings for every lecture, regular mock tests in the real exam format and a mentor until exam day.",
+    "detailCta": "Book a free demo for {code}",
+    "detailOther": "Other papers at this level",
+    "back": "All papers",
+    "disclaimer": "Syllabus summaries are for guidance. Always check the current ACCA syllabus for your exam sitting."
+  }
+}

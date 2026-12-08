@@ -1,0 +1,265 @@
+{
+  "eyebrow": "Where can you learn?",
+  "title": "Learn in a classroom, or from your phone. Anywhere.",
+  "lead": "Green means open today. Yellow means coming soon. Blue means you can join right now, from any place in the world.",
+  "legend": [
+    { "status": "now", "label": "Classroom open now" },
+    { "status": "soon", "label": "Classroom opening soon" },
+    { "status": "online", "label": "Online, anywhere" }
+  ],
+  "cards": [
+    {
+      "id": "centres",
+      "status": "now",
+      "badge": "✓ Open now",
+      "title": "Classroom centres",
+      "media": "mira",
+      "text": "Walk in, sit with a teacher and your batch.",
+      "places": [
+        { "name": "Mira Road, Mumbai", "note": "Maharashtra" },
+        { "name": "Gujarat", "note": "Centre address shared on your demo call" }
+      ],
+      "cta": {
+        "label": "Visit a centre: book free demo",
+        "mode": "Classroom (Mira Road or Gujarat)",
+        "variant": "primary"
+      }
+    },
+    {
+      "id": "new",
+      "status": "soon",
+      "badge": "⏳ Opening soon",
+      "title": "New classrooms",
+      "media": "colaba",
+      "text": "More cities are on the way. Join the list and we call you first.",
+      "places": [
+        { "name": "Colaba, South Mumbai", "note": "Next centre" },
+        { "name": "More cities across India", "note": "Tell us your city" }
+      ],
+      "cta": {
+        "label": "Tell me when it opens",
+        "mode": "Notify me: new centre opening",
+        "variant": "outlineGold"
+      }
+    },
+    {
+      "id": "online",
+      "status": "online",
+      "badge": "● Live today",
+      "title": "Online classes",
+      "media": "online",
+      "text": "Same teachers, same notes, same mock tests. From home.",
+      "places": [
+        { "name": "All of India", "note": "Every city and village" },
+        { "name": "Around the world", "note": "Gulf, UK, USA, Canada and more" }
+      ],
+      "cta": {
+        "label": "Join online: book free demo",
+        "mode": "Online (live and recorded)",
+        "variant": "primary"
+      }
+    }
+  ],
+  "picker": {
+    "title": "Not sure? Tell us where you live.",
+    "groupLabel": "Where do you live?",
+    "placeholder": "Tap your place above.",
+    "placeholderRest": " We will tell you the best way to learn.",
+    "cta": "Book my free demo",
+    "regions": [
+      {
+        "id": "mira-road",
+        "name": "Mira Road",
+        "status": "now",
+        "headline": "Good news: a classroom centre is open in Mira Road.",
+        "text": "You can also join online if you cannot travel.",
+        "mode": "Classroom (Mira Road or Gujarat)",
+        "centres": ["mira", "online"]
+      },
+      {
+        "id": "mumbai",
+        "name": "Mumbai (other area)",
+        "status": "soon",
+        "headline": "Start online today.",
+        "text": "Mira Road centre is open now, and a new Colaba centre is opening soon. We will call you first.",
+        "mode": "Online (live and recorded)",
+        "centres": ["online", "mira"]
+      },
+      {
+        "id": "gujarat",
+        "name": "Gujarat",
+        "status": "now",
+        "headline": "Good news: a classroom centre is open in Gujarat.",
+        "text": "You can also join online.",
+        "mode": "Classroom (Mira Road or Gujarat)",
+        "centres": ["gujarat", "online"]
+      },
+      {
+        "id": "india",
+        "name": "Another Indian city",
+        "status": "online",
+        "headline": "Join online today.",
+        "text": "Same teachers and mock tests as the classroom. Tell us your city, so we can call you when a centre opens near you.",
+        "mode": "Online (live and recorded)",
+        "centres": ["online"]
+      },
+      {
+        "id": "abroad",
+        "name": "Outside India",
+        "status": "online",
+        "headline": "Join online from anywhere.",
+        "text": "We show class timings in your own country clock when you book.",
+        "mode": "Online (live and recorded)",
+        "centres": ["online"]
+      }
+    ]
+  },
+  "centres": [
+    {
+      "id": "mira",
+      "name": "Mira Road centre",
+      "area": "Mira Road, Mumbai, Maharashtra",
+      "status": "now",
+      "type": "Classroom"
+    },
+    {
+      "id": "gujarat",
+      "name": "Gujarat centre",
+      "area": "Address shared on your demo call",
+      "status": "now",
+      "type": "Classroom"
+    },
+    {
+      "id": "colaba",
+      "name": "Colaba centre",
+      "area": "Colaba, South Mumbai",
+      "status": "soon",
+      "type": "Classroom"
+    },
+    {
+      "id": "online",
+      "name": "Live online",
+      "area": "India and worldwide",
+      "status": "online",
+      "type": "Online"
+    }
+  ],
+  "finder": {
+    "eyebrow": "Batch finder",
+    "title": "Find a batch that fits your week.",
+    "lead": "Pick where you live, which days suit you and a time of day. We show the closest matching centre and batch.",
+    "fields": {
+      "region": "Where do you live?",
+      "days": "Which days suit you?",
+      "time": "What time of day?"
+    },
+    "dayOptions": [
+      { "id": "weekday", "label": "Weekdays (Mon to Fri)" },
+      { "id": "weekend", "label": "Weekends (Sat and Sun)" }
+    ],
+    "timeOptions": [
+      { "id": "morning", "label": "Morning" },
+      { "id": "afternoon", "label": "Afternoon" },
+      { "id": "evening", "label": "Evening" }
+    ],
+    "resultEyebrow": "Your best match",
+    "noMatch": "No batch matches exactly yet. Book a demo and a mentor will find the closest slot for you.",
+    "alsoLabel": "Also works for you",
+    "fine": "Sample batch timings. Final timings are confirmed when you enrol.",
+    "cta": "Book a demo for this batch"
+  },
+  "batches": [
+    {
+      "id": "mira-wd-eve",
+      "centre": "mira",
+      "days": "weekday",
+      "time": "evening",
+      "label": "Mon, Wed, Fri",
+      "hours": "7:00 to 8:30 PM IST"
+    },
+    {
+      "id": "mira-we-mor",
+      "centre": "mira",
+      "days": "weekend",
+      "time": "morning",
+      "label": "Sat and Sun",
+      "hours": "10:00 AM to 1:00 PM IST"
+    },
+    {
+      "id": "guj-wd-aft",
+      "centre": "gujarat",
+      "days": "weekday",
+      "time": "afternoon",
+      "label": "Tue, Thu",
+      "hours": "4:00 to 6:00 PM IST"
+    },
+    {
+      "id": "guj-we-mor",
+      "centre": "gujarat",
+      "days": "weekend",
+      "time": "morning",
+      "label": "Sat and Sun",
+      "hours": "11:30 AM to 2:00 PM IST"
+    },
+    {
+      "id": "on-wd-mor",
+      "centre": "online",
+      "days": "weekday",
+      "time": "morning",
+      "label": "Mon, Wed, Fri",
+      "hours": "11:00 AM to 12:30 PM IST"
+    },
+    {
+      "id": "on-wd-aft",
+      "centre": "online",
+      "days": "weekday",
+      "time": "afternoon",
+      "label": "Mon to Fri",
+      "hours": "5:00 to 6:30 PM IST"
+    },
+    {
+      "id": "on-wd-eve",
+      "centre": "online",
+      "days": "weekday",
+      "time": "evening",
+      "label": "Mon, Wed, Fri",
+      "hours": "7:00 to 8:30 PM IST"
+    },
+    {
+      "id": "on-wd-late",
+      "centre": "online",
+      "days": "weekday",
+      "time": "evening",
+      "label": "Tue, Thu",
+      "hours": "8:30 to 10:00 PM IST"
+    },
+    {
+      "id": "on-we-mor",
+      "centre": "online",
+      "days": "weekend",
+      "time": "morning",
+      "label": "Sat and Sun",
+      "hours": "10:00 to 11:30 AM IST"
+    },
+    {
+      "id": "on-we-aft",
+      "centre": "online",
+      "days": "weekend",
+      "time": "afternoon",
+      "label": "Sat and Sun",
+      "hours": "4:00 to 5:30 PM IST"
+    },
+    {
+      "id": "on-we-eve",
+      "centre": "online",
+      "days": "weekend",
+      "time": "evening",
+      "label": "Sat and Sun",
+      "hours": "7:00 to 8:30 PM IST"
+    }
+  ],
+  "page": {
+    "title": "Locations and online classes",
+    "description": "ACCA classroom centres in Mira Road and Gujarat, Colaba opening soon, and live online classes for students in India and worldwide."
+  }
+}

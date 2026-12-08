@@ -1,0 +1,43 @@
+{
+  "eyebrow": "Questions",
+  "title": "Answers before you ask.",
+  "items": [
+    {
+      "q": "How do I enrol?",
+      "a": "Book a free demo, speak to a mentor, choose your papers and batch. After that we send your login for the class platform and app."
+    },
+    {
+      "q": "Are classes in Hindi and Urdu?",
+      "a": "Yes. Lectures are taught in Hindi and Urdu. Exam papers and standard ACCA study material stay in English, and your teacher helps you get comfortable with both."
+    },
+    {
+      "q": "Can I watch recordings if I miss a class?",
+      "a": "Yes. Live classes are recorded and you can watch them again from the platform."
+    },
+    {
+      "q": "Who teaches the classes?",
+      "a": "ACCA and CA qualified professionals. Meet the faculty on your demo call."
+    },
+    {
+      "q": "Do you help with exam preparation?",
+      "a": "Yes. You get mock tests in the real exam format and mentor support through to exam day."
+    },
+    {
+      "q": "What do I need to join online?",
+      "a": "A phone, tablet or laptop with internet. You can also install our app for lessons on the go."
+    },
+    {
+      "q": "Can I join from outside India?",
+      "a": "Yes. Pick your country in the booking form and choose a class time that fits your day."
+    },
+    {
+      "q": "Where are the offline centres?",
+      "a": "We run coaching centres in Mumbai and other Indian cities. Message us on WhatsApp for the one nearest to you."
+    }
+  ],
+  "page": {
+    "title": "Frequently asked questions",
+    "description": "Answers about enrolling, Hindi and Urdu classes, recordings, faculty, exam preparation and joining ACCA classes from outside India.",
+    "more": "Still have a question? Message us on WhatsApp and we reply fast."
+  }
+}

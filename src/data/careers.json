@@ -1,0 +1,13 @@
+{
+  "eyebrow": "After ACCA",
+  "title": "Where this qualification can take you.",
+  "lead": "ACCA is recognised by employers across the world, so your options are not limited to one city or one country.",
+  "roles": [
+    { "title": "Auditor", "sub": "Big and mid-size firms" },
+    { "title": "Tax consultant", "sub": "Advisory and corporate" },
+    { "title": "Financial analyst", "sub": "Banks and companies" },
+    { "title": "Management accountant", "sub": "Inside a business" },
+    { "title": "Finance manager", "sub": "Teams and budgets" },
+    { "title": "CFO track", "sub": "Leadership roles" }
+  ]
+}

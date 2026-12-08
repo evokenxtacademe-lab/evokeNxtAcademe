@@ -1,0 +1,48 @@
+{
+  "eyebrow": "See it for real",
+  "title": "Real classes. Real students. Real teachers.",
+  "lead": "No stock photos. These are actual pictures and footage from our centres and live classes, so you can see exactly where you will learn.",
+  "placeholderNote": "Real photo goes here",
+  "videoBadge": "REAL FOOTAGE",
+  "grid": ["video", "classroom", "faculty", "students", "mocktest"],
+  "media": {
+    "hero": {
+      "src": "",
+      "label": "Hero background",
+      "hint": "Optional full hero background photo"
+    },
+    "hero1": { "src": "", "label": "Real photo", "hint": "Live class" },
+    "hero2": { "src": "", "label": "Real photo", "hint": "Students" },
+    "hero3": { "src": "", "label": "Real photo", "hint": "Teacher" },
+    "mira": {
+      "src": "",
+      "label": "Mira Road classroom",
+      "hint": "Photo of the Mira Road classroom"
+    },
+    "colaba": {
+      "src": "",
+      "label": "Colaba, opening soon",
+      "hint": "Photo or render of the Colaba site"
+    },
+    "online": {
+      "src": "",
+      "label": "A live online class",
+      "hint": "Screenshot or photo of a live online class"
+    },
+    "video": {
+      "src": "",
+      "poster": "",
+      "type": "video",
+      "label": "Walk through our centre",
+      "hint": "Real footage: walk-through of the centre (1 to 2 min)"
+    },
+    "classroom": { "src": "", "label": "Inside a live class", "hint": "Photo: batch in class" },
+    "faculty": { "src": "", "label": "Our faculty", "hint": "Photo: faculty at work" },
+    "students": {
+      "src": "",
+      "label": "Students and mentors",
+      "hint": "Photo: students with a mentor"
+    },
+    "mocktest": { "src": "", "label": "Mock exam practice", "hint": "Photo: mock test session" }
+  }
+}

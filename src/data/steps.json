@@ -1,0 +1,19 @@
+{
+  "eyebrow": "How it works",
+  "title": "From first question to first class in 4 steps.",
+  "steps": [
+    { "title": "Book a free demo", "text": "Pick a slot below. No payment, no login." },
+    {
+      "title": "Meet a mentor",
+      "text": "Tell us your goal. We suggest the right level and papers."
+    },
+    {
+      "title": "Join your batch",
+      "text": "Choose live online or an offline centre. Get your login and notes."
+    },
+    {
+      "title": "Learn, test, pass",
+      "text": "Attend classes, take mock exams, get doubt support until exam day."
+    }
+  ]
+}

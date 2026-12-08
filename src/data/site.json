@@ -1,0 +1,91 @@
+{
+  "brand": {
+    "name": "EvokeNxt",
+    "suffix": "Academe",
+    "fullName": "EvokeNxt Academe",
+    "tagline": "Envision · Enlighten · Evolve",
+    "summary": "ACCA coaching in Hindi and Urdu, online and offline."
+  },
+  "seo": {
+    "siteUrl": "https://www.evokenxtacademe.com",
+    "defaultTitle": "EvokeNxt Academe | ACCA Coaching in Hindi and Urdu",
+    "titleTemplate": "%s | EvokeNxt Academe",
+    "description": "Learn ACCA online in Hindi and Urdu. Live classes, recorded lectures, mock exams and mentor support, from anywhere in the world.",
+    "locale": "en_IN"
+  },
+  "nav": [
+    { "label": "Where to learn", "to": "/#where" },
+    { "label": "See it for real", "to": "/#real" },
+    { "label": "Find your path", "to": "/#find" },
+    { "label": "How you learn", "to": "/#learn" },
+    { "label": "ACCA papers", "to": "/#courses" },
+    { "label": "Questions", "to": "/#faq" }
+  ],
+  "drawerNav": [
+    { "label": "Where to learn", "to": "/#where" },
+    { "label": "Find your path", "to": "/#find" },
+    { "label": "How you learn", "to": "/#learn" },
+    { "label": "ACCA papers", "to": "/#courses" },
+    { "label": "Book a free demo", "to": "/#book" },
+    { "label": "Questions", "to": "/#faq" }
+  ],
+  "pagesNav": [
+    { "label": "All courses", "to": "/courses" },
+    { "label": "Study modes", "to": "/learn" },
+    { "label": "Locations", "to": "/locations" },
+    { "label": "About us", "to": "/about" },
+    { "label": "FAQ", "to": "/faq" },
+    { "label": "Book a demo", "to": "/book" }
+  ],
+  "headerCta": { "label": "Book free demo", "to": "/#book" },
+  "contact": {
+    "phone": "+91 96533 65799",
+    "phoneHref": "tel:+919653365799",
+    "email": "support@evokenxtacademe.com",
+    "whatsappNumber": "919653365799",
+    "whatsappDisplay": "wa.me/919653365799",
+    "whatsappGreeting": "Hi EvokeNxt Academe, I want to know about ACCA classes.",
+    "whatsappFees": "Hi, please share the ACCA fee and batch details."
+  },
+  "socials": [
+    {
+      "label": "Instagram",
+      "handle": "@evokenxt_academe",
+      "href": "https://www.instagram.com/evokenxt_academe"
+    },
+    {
+      "label": "YouTube",
+      "handle": "@evokenxtacademe",
+      "href": "https://www.youtube.com/@evokenxtacademe"
+    },
+    { "label": "Facebook", "handle": "", "href": "https://www.facebook.com/" }
+  ],
+  "footer": {
+    "contactTitle": "Contact",
+    "followTitle": "Follow",
+    "pagesTitle": "Explore",
+    "made": "Website prototype by Orator Hype Private Limited · Proposal OHPL/26-27/189 · Figures, timings and centre details to be confirmed by EvokeNxt before launch."
+  },
+  "dock": { "book": "Book free demo", "whatsapp": "WhatsApp" },
+  "finalCta": {
+    "title": "Your ACCA journey can start this week.",
+    "text": "Book a free demo class or talk to us directly. We reply fast.",
+    "primary": { "label": "Book a free demo class", "to": "/#book" },
+    "whatsappLabel": "WhatsApp +91 96533 65799"
+  },
+  "strip": [
+    "Taught in Hindi and Urdu",
+    "ACCA and CA qualified faculty",
+    "Live and recorded classes",
+    "Mock exams in real format",
+    "Mentor support to exam day",
+    "Join from India, Gulf, UK, USA"
+  ],
+  "notFound": {
+    "eyebrow": "Error 404",
+    "title": "This page took an exemption.",
+    "text": "We could not find the page you were looking for. It may have moved, or the link may be wrong.",
+    "primary": { "label": "Back to home", "to": "/" },
+    "secondary": { "label": "See all ACCA papers", "to": "/courses" }
+  }
+}

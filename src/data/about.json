@@ -1,0 +1,39 @@
+{
+  "eyebrow": "In simple words",
+  "title": "What is EvokeNxt Academe?",
+  "lead": "We teach ACCA, a professional accounting qualification that employers in many countries respect. You can sit in one of our centres or join from your phone at home.",
+  "cards": [
+    {
+      "q": "What is ACCA?",
+      "a": "A worldwide accounting qualification. Pass the papers in three levels, add work experience, and you earn a title that opens jobs in audit, tax, finance and management."
+    },
+    {
+      "q": "Who is it for?",
+      "a": "Students after 12th, commerce graduates, CA or CMA students, and working people who want an accounting career in India or abroad."
+    },
+    {
+      "q": "What do we do?",
+      "a": "We teach every paper in Hindi and Urdu, test you often with mock exams, and keep a mentor with you until exam day."
+    }
+  ],
+  "page": {
+    "title": "About EvokeNxt Academe",
+    "description": "EvokeNxt Academe teaches ACCA in Hindi and Urdu, online and in classroom centres, with ACCA and CA qualified faculty.",
+    "mottoTitle": "Envision · Enlighten · Evolve",
+    "mottoText": "Our name carries our promise. We help you picture a global accounting career, explain every concept in the language you think in, and stay with you as you grow from your first class to ACCA membership.",
+    "values": [
+      {
+        "title": "Envision",
+        "text": "See where ACCA can take you, from audit and tax to CFO roles, in India and abroad."
+      },
+      {
+        "title": "Enlighten",
+        "text": "Understand every paper clearly, taught in Hindi and Urdu by ACCA and CA qualified teachers."
+      },
+      {
+        "title": "Evolve",
+        "text": "Practise with mock exams in the real format and keep a mentor by your side until exam day."
+      }
+    ]
+  }
+}

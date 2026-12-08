@@ -1,0 +1,63 @@
+{
+  "eyebrow": "How you learn",
+  "title": "Three ways to join. Pick what suits your day.",
+  "modes": [
+    {
+      "id": "live",
+      "icon": "monitor",
+      "featured": true,
+      "tag": "Most chosen",
+      "title": "Live online classes",
+      "text": "Sit in a real class from home. Ask questions, get answers on the spot.",
+      "features": [
+        "Timings that suit India, Gulf, UK and USA",
+        "Works on phone, tablet and laptop",
+        "Every class is recorded for you"
+      ],
+      "bookMode": "Online (live and recorded)"
+    },
+    {
+      "id": "recorded",
+      "icon": "play",
+      "featured": false,
+      "title": "Recorded lectures",
+      "text": "Missed a class or want to revise? Watch again, any time, as often as you need.",
+      "features": [
+        "Clear 4K video lessons",
+        "Watch at your own speed",
+        "Revise right before the exam"
+      ],
+      "bookMode": "Online (live and recorded)"
+    },
+    {
+      "id": "offline",
+      "icon": "mapPin",
+      "featured": false,
+      "title": "Offline centres",
+      "text": "Prefer a classroom? Join our centres in Mira Road and Gujarat today. Colaba and more cities are opening soon.",
+      "features": [
+        "Face-to-face teacher support",
+        "Study with batch mates",
+        "Same notes and mock tests as online"
+      ],
+      "bookMode": "Classroom (Mira Road or Gujarat)"
+    }
+  ],
+  "pricing": "Fees depend on the papers and batch you pick; we share them on the demo call.",
+  "comparison": {
+    "title": "Compare the three side by side",
+    "columns": ["Live online", "Recorded", "Offline centre"],
+    "rows": [
+      { "label": "Ask questions in class", "values": [true, false, true] },
+      { "label": "Watch again any time", "values": [true, true, true] },
+      { "label": "Join from anywhere", "values": [true, true, false] },
+      { "label": "Study with batch mates in person", "values": [false, false, true] },
+      { "label": "Mock tests in real exam format", "values": [true, true, true] },
+      { "label": "Mentor support to exam day", "values": [true, true, true] }
+    ]
+  },
+  "page": {
+    "title": "Study modes",
+    "description": "Compare live online ACCA classes, recorded lectures and offline classroom centres, all taught in Hindi and Urdu."
+  }
+}

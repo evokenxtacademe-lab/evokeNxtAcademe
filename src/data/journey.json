@@ -1,0 +1,33 @@
+{
+  "eyebrow": "Your roadmap",
+  "title": "From first class to ACCA member.",
+  "stages": [
+    {
+      "n": "1",
+      "title": "Knowledge",
+      "text": "Learn the basics of business and accounting.",
+      "papers": ["BT", "MA", "FA"]
+    },
+    {
+      "n": "2",
+      "title": "Skills",
+      "text": "Apply it: tax, audit, reporting, finance.",
+      "papers": ["LW", "PM", "TX", "FR", "AA", "FM"]
+    },
+    {
+      "n": "3",
+      "title": "Professional",
+      "text": "Think like a finance leader.",
+      "papers": ["SBL", "SBR"],
+      "extra": "+ 2 options"
+    },
+    {
+      "n": "★",
+      "title": "ACCA member",
+      "text": "Complete the ethics module and the required practical work experience.",
+      "papers": [],
+      "final": true
+    }
+  ],
+  "note": "Exams run in four sittings a year (March, June, September, December). Graduates and CA or CMA students may earn exemptions from some papers; your mentor checks yours."
+}

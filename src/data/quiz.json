@@ -1,0 +1,81 @@
+{
+  "eyebrow": "Find your path",
+  "title": "Not sure where to start? Answer two questions.",
+  "lead": "Tap your answers. You get a starting point and a study pace right away. A mentor confirms the details on your free demo call.",
+  "questions": [
+    {
+      "id": "who",
+      "label": "1. Who are you?",
+      "defaultIndex": 0,
+      "options": [
+        {
+          "id": "school",
+          "title": "Student after 12th",
+          "sub": "Starting from the beginning",
+          "level": "Student after 12th",
+          "start": "Knowledge level: BT, MA and FA. Then move to Skills.",
+          "note": "Starting from scratch usually takes about 3 to 4 years in total. Your mentor confirms the entry requirement for your marks."
+        },
+        {
+          "id": "grad",
+          "title": "Graduate (B.Com or other)",
+          "sub": "You may get exemptions",
+          "level": "Graduate",
+          "start": "First check which Knowledge papers you are exempt from, then begin at Skills level.",
+          "note": "Commerce graduates may earn exemptions, which shortens the path. Bring your degree marksheet to the demo call."
+        },
+        {
+          "id": "work",
+          "title": "Working professional",
+          "sub": "Studying alongside a job",
+          "level": "Working professional",
+          "start": "Begin at the level that matches your work. Accounts or audit work helps with Skills papers.",
+          "note": "Evening and weekend batches are best for you. Recordings cover any class you miss."
+        },
+        {
+          "id": "cma",
+          "title": "CA or CMA student",
+          "sub": "Many papers may be exempt",
+          "level": "CA / CMA student",
+          "start": "Ask for an exemption check first. Many students begin straight at Skills or Professional papers.",
+          "note": "Exemptions depend on the papers you have cleared. Your mentor maps them for you."
+        }
+      ]
+    },
+    {
+      "id": "hours",
+      "label": "2. How many hours a week can you study?",
+      "defaultIndex": 1,
+      "options": [
+        {
+          "id": "low",
+          "title": "Under 8 hours",
+          "sub": "Busy schedule",
+          "pace": "1 paper per exam sitting",
+          "how": "Slow and steady. Use recordings to fit study around your day."
+        },
+        {
+          "id": "mid",
+          "title": "8 to 15 hours",
+          "sub": "A steady routine",
+          "pace": "2 papers per exam sitting",
+          "how": "Two live classes a week plus one mock test on the weekend."
+        },
+        {
+          "id": "high",
+          "title": "15 hours or more",
+          "sub": "Full-time focus",
+          "pace": "2 to 3 papers per exam sitting",
+          "how": "Daily classes and weekly mock tests. Fastest route to ACCA."
+        }
+      ]
+    }
+  ],
+  "result": {
+    "eyebrow": "Your starting point",
+    "titleTemplate": "{who}, studying {hours} a week",
+    "rows": { "start": "Start here", "pace": "Suggested pace", "note": "Good to know" },
+    "cta": "Book a demo for this path",
+    "fine": "This is a guide. Exemptions, fees and exact papers are confirmed by your mentor."
+  }
+}
