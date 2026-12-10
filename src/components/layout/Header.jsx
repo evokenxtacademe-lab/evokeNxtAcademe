@@ -4,7 +4,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
 import { getSite } from '@/lib/data';
 import { cn } from '@/lib/utils';
-import Logo from '../../assets/logo/evoke.png';
+import Logo from '../../assets/logo/evoke-transparent.png';
 import Button from '@/components/ui/Button';
 
 export default function Header() {
@@ -55,7 +55,7 @@ export default function Header() {
           <img
             src={Logo}
             alt="Evoke Logo"
-            className="h-20"
+            className="h-10 w-auto shrink-0"
           />
           <nav className="hidden gap-[26px] md:flex" aria-label="Main">
             {nav.map((item) => (
